@@ -1,0 +1,60 @@
+.navbar {
+  width: 100%;
+  padding: 15px 25px;
+  background: #2d2d2d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Arial;
+  margin-top: 0%;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar-search {
+  display: flex;
+  gap: 8px;
+}
+
+.navbar-search input {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #1d1d1d;
+  width: 180px;
+}
+
+.navbar-search button {
+  padding: 6px 12px;
+  border: none;
+  background: #0077ff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar-search button:hover {
+  background: #005fcc;
+}
+
+.resultado-container {
+  margin: 20px auto;
+  max-width: 600px;
+  font-family: Arial;
+}
+
+.resultado-card {
+  padding: 15px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  border-radius: 6px;
+}
+
+.erro {
+  color: red;
+  font-weight: bold;
+}
