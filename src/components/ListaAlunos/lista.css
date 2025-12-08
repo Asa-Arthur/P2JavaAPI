@@ -1,0 +1,81 @@
+.tabela-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #353535;
+  border-radius: 8px;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.tabela th,
+.tabela td {
+  padding: 12px 10px;
+  border: 1px solid #454545;
+  text-align: left;
+}
+
+.tabela th {
+  background: #545454;
+  font-weight: bold;
+}
+
+.tabela tr:hover {
+  background: #656565;
+}
+
+.btn-delete {
+  padding: 6px 10px;
+  border: none;
+  background: #d9534f;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-editar{
+padding: 6px 10px;
+  margin-right: 10px;
+  border: none;
+  background: #1313ad;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-editar:hover {
+  background: #111181;
+}
+
+.btn-delete:hover {
+  background: #c9302c;
+}
+
+.notFound {
+  color: #ff6666;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.novo-aluno-btn-area {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.btn-novo {
+  padding: 8px 14px;
+  background: #4caf50;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-novo:hover {
+  background: #45a049;
+}

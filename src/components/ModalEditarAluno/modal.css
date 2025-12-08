@@ -1,0 +1,75 @@
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-card {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.campo-linha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.campo-linha label {
+  width: 80px; /* Ajuste como quiser */
+  font-weight: 500;
+}
+
+.campo {
+  flex: 1;
+  padding: 6px 10px;
+  border: none;
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 4px;
+}
+
+
+.btn-save {
+  padding: 6px 10px;
+  border: none;
+  background: #4caf50;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.btn-cancel {
+  padding: 6px 10px;
+  border: none;
+  background: #d9534f;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}

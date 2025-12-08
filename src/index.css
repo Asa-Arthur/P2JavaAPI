@@ -1,0 +1,74 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ajuste no body para permitir scroll normal */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background, #242424);
+  color: var(--text, rgba(255, 255, 255, 0.87));
+}
+
+/* NAVBAR ESTILIZADA */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw; /* ocupa exatamente a largura da janela */
+  height: 70px; /* altura fixa da navbar */
+  background-color: #1a1a1a;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+
+  box-sizing: border-box; /* evita estourar bordas */
+}
+
+.navbar-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.navbar-search {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.navbar-search input {
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #2c2c2c;
+  color: white;
+}
+
+.navbar-search input:focus {
+  outline: 2px solid #646cff;
+}
+
+.navbar-search button {
+  padding: 0.5rem 1rem;
+}
+
+/* Espaçamento do conteúdo por causa da navbar fixa */
+.main-content {
+  padding-top: 70px; /* igual à altura da navbar */
+  width: 100%;
+  box-sizing: border-box;
+}
